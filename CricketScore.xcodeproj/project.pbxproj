@@ -1,0 +1,542 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02AC47AF1ECC35BBB14D1725 /* TeamLogos.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 37B7B3A9A9E321AF320F71F8 /* TeamLogos.xcassets */; };
+		05038E170CA8166F0D22062E /* MatchAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5D5855504A9A3CC817C064F /* MatchAttributes.swift */; };
+		09C771256D7CADEDECDD9795 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1607ECC64E30DBADCFF042FE /* Foundation.framework */; };
+		1C41FBA855376BD64810FFD8 /* CricketSmartStackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B7B25C6C7D0D58B9581948E /* CricketSmartStackView.swift */; };
+		254865EE465DBEBB8A881CFB /* MatchSimulation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22AE966584917C335DC5DDEC /* MatchSimulation.swift */; };
+		4FFE439A17141A0340F6324B /* MatchController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5881D99E852B55B9A7DB12BB /* MatchController.swift */; };
+		52ED141C071E4EFC7B1F6A67 /* CricketLockScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E7A0308E4AF0CB167D7586A /* CricketLockScreenView.swift */; };
+		6B2E27565548CCD744F79A39 /* CricketCompactViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29A3133701DB772C85858BB5 /* CricketCompactViews.swift */; };
+		71B8EBBC1DD37FECAEE6B3E8 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1607ECC64E30DBADCFF042FE /* Foundation.framework */; };
+		78CDD6E16B4F928218D8C6DC /* CricketTeamLogo.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2BA49E601D7B3132C973A29 /* CricketTeamLogo.swift */; };
+		894A9BF916415EF2797432F1 /* CricketActivityWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51BEAA047C5314845D26C6B2 /* CricketActivityWidget.swift */; };
+		96203E89CC3D4E13D9BEA9CC /* CricketScoreApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E153CDDDAC0206CF7722040 /* CricketScoreApp.swift */; };
+		A503FC93EBD1AB3BC6531F3B /* CricketActivity.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 3101F0D22F3B548E66AE5407 /* CricketActivity.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		ADF8E891A8E5DAC3AE20BE5C /* TeamLogos.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 37B7B3A9A9E321AF320F71F8 /* TeamLogos.xcassets */; };
+		B42FB42C8184AC1739ECD1E9 /* CricketTeamLogo.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2BA49E601D7B3132C973A29 /* CricketTeamLogo.swift */; };
+		B572711D01699B551C6BCD9D /* CricketActivityMinimalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4B0D16C4FF84A741456B12 /* CricketActivityMinimalView.swift */; };
+		B64C7E282D100DCBFB2990F9 /* CricketDynamicIsland.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72258EE99DE6307EC5F75B6D /* CricketDynamicIsland.swift */; };
+		CE15AD473137AEEB965ACCA1 /* CricketExpandedDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7215940DCE0764445FF7DE55 /* CricketExpandedDetailsView.swift */; };
+		E187BDEF6271D161BA808CCB /* CricketActivityContentViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB246F4C1303AD6ED2E1E4E0 /* CricketActivityContentViews.swift */; };
+		FF026339D175742232659ADF /* MatchAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5D5855504A9A3CC817C064F /* MatchAttributes.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		495AE71536A2BE43F12BC175 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CA5060BD28E62F7EE8F4C3FA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 932F97F215213A13506774A7;
+			remoteInfo = CricketActivity;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		996154708A41C8513FCA3562 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A503FC93EBD1AB3BC6531F3B /* CricketActivity.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0E153CDDDAC0206CF7722040 /* CricketScoreApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CricketScoreApp.swift; sourceTree = "<group>"; };
+		1607ECC64E30DBADCFF042FE /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		22AE966584917C335DC5DDEC /* MatchSimulation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MatchSimulation.swift; sourceTree = "<group>"; };
+		29A3133701DB772C85858BB5 /* CricketCompactViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CricketCompactViews.swift; sourceTree = "<group>"; };
+		3101F0D22F3B548E66AE5407 /* CricketActivity.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CricketActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		37B7B3A9A9E321AF320F71F8 /* TeamLogos.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = TeamLogos.xcassets; sourceTree = "<group>"; };
+		4C4B0D16C4FF84A741456B12 /* CricketActivityMinimalView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CricketActivityMinimalView.swift; sourceTree = "<group>"; };
+		51BEAA047C5314845D26C6B2 /* CricketActivityWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CricketActivityWidget.swift; sourceTree = "<group>"; };
+		5881D99E852B55B9A7DB12BB /* MatchController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MatchController.swift; sourceTree = "<group>"; };
+		7215940DCE0764445FF7DE55 /* CricketExpandedDetailsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CricketExpandedDetailsView.swift; sourceTree = "<group>"; };
+		72258EE99DE6307EC5F75B6D /* CricketDynamicIsland.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CricketDynamicIsland.swift; sourceTree = "<group>"; };
+		7A57DC2E2039AA2C3D05EE24 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8B7B25C6C7D0D58B9581948E /* CricketSmartStackView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CricketSmartStackView.swift; sourceTree = "<group>"; };
+		9E7A0308E4AF0CB167D7586A /* CricketLockScreenView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CricketLockScreenView.swift; sourceTree = "<group>"; };
+		AB246F4C1303AD6ED2E1E4E0 /* CricketActivityContentViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CricketActivityContentViews.swift; sourceTree = "<group>"; };
+		B9EC4187FE61A95F5F7DD26B /* CricketScore.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CricketScore.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2BA49E601D7B3132C973A29 /* CricketTeamLogo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CricketTeamLogo.swift; sourceTree = "<group>"; };
+		E5D5855504A9A3CC817C064F /* MatchAttributes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MatchAttributes.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		30B446BCFB449A45A25188F4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71B8EBBC1DD37FECAEE6B3E8 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A0B3E4D8F669E4DEEE957F6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09C771256D7CADEDECDD9795 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0095E603E0F865883F0E53CE /* CricketScore */ = {
+			isa = PBXGroup;
+			children = (
+				0E153CDDDAC0206CF7722040 /* CricketScoreApp.swift */,
+				5881D99E852B55B9A7DB12BB /* MatchController.swift */,
+				22AE966584917C335DC5DDEC /* MatchSimulation.swift */,
+			);
+			path = CricketScore;
+			sourceTree = "<group>";
+		};
+		0B70BC15F2BECD70B3C54C9F /* CricketActivity */ = {
+			isa = PBXGroup;
+			children = (
+				51BEAA047C5314845D26C6B2 /* CricketActivityWidget.swift */,
+				7A57DC2E2039AA2C3D05EE24 /* Info.plist */,
+				9E7A0308E4AF0CB167D7586A /* CricketLockScreenView.swift */,
+				72258EE99DE6307EC5F75B6D /* CricketDynamicIsland.swift */,
+				7215940DCE0764445FF7DE55 /* CricketExpandedDetailsView.swift */,
+				29A3133701DB772C85858BB5 /* CricketCompactViews.swift */,
+				AB246F4C1303AD6ED2E1E4E0 /* CricketActivityContentViews.swift */,
+				4C4B0D16C4FF84A741456B12 /* CricketActivityMinimalView.swift */,
+				8B7B25C6C7D0D58B9581948E /* CricketSmartStackView.swift */,
+			);
+			path = CricketActivity;
+			sourceTree = "<group>";
+		};
+		25F5F55D6A1529D361E718CA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B9EC4187FE61A95F5F7DD26B /* CricketScore.app */,
+				3101F0D22F3B548E66AE5407 /* CricketActivity.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3457FC92973255C8942DEA3C /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				1607ECC64E30DBADCFF042FE /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		34C86DB4DF2529F6DFFEE69C = {
+			isa = PBXGroup;
+			children = (
+				25F5F55D6A1529D361E718CA /* Products */,
+				751013DE150F97BE4E41EC0A /* Frameworks */,
+				0095E603E0F865883F0E53CE /* CricketScore */,
+				0B70BC15F2BECD70B3C54C9F /* CricketActivity */,
+				C5708B34E1BAC097455CB4D2 /* Shared */,
+			);
+			sourceTree = "<group>";
+		};
+		751013DE150F97BE4E41EC0A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3457FC92973255C8942DEA3C /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		C5708B34E1BAC097455CB4D2 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				E5D5855504A9A3CC817C064F /* MatchAttributes.swift */,
+				D2BA49E601D7B3132C973A29 /* CricketTeamLogo.swift */,
+				37B7B3A9A9E321AF320F71F8 /* TeamLogos.xcassets */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		932F97F215213A13506774A7 /* CricketActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BE238C7B09C796A700E065D0 /* Build configuration list for PBXNativeTarget "CricketActivity" */;
+			buildPhases = (
+				72E844A37B9ECC0B21394851 /* Sources */,
+				30B446BCFB449A45A25188F4 /* Frameworks */,
+				11C5870EE07855E3ADE934A1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CricketActivity;
+			productName = CricketActivity;
+			productReference = 3101F0D22F3B548E66AE5407 /* CricketActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		C4920ED5CBA4B107327CA71A /* CricketScore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE032098A7BD84C25C9C9B3B /* Build configuration list for PBXNativeTarget "CricketScore" */;
+			buildPhases = (
+				8BDB2318C6D5723ED49D3138 /* Sources */,
+				5A0B3E4D8F669E4DEEE957F6 /* Frameworks */,
+				0FEA06DD7E63D4E301F656B8 /* Resources */,
+				996154708A41C8513FCA3562 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2BFF942C36D24686DB2CB9D3 /* PBXTargetDependency */,
+			);
+			name = CricketScore;
+			productName = CricketScore;
+			productReference = B9EC4187FE61A95F5F7DD26B /* CricketScore.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CA5060BD28E62F7EE8F4C3FA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					932F97F215213A13506774A7 = {
+						DevelopmentTeam = 3AQY4M8687;
+						ProvisioningStyle = Automatic;
+					};
+					C4920ED5CBA4B107327CA71A = {
+						DevelopmentTeam = 3AQY4M8687;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 249FD59F41F81BD8336D97D4 /* Build configuration list for PBXProject "CricketScore" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 34C86DB4DF2529F6DFFEE69C;
+			productRefGroup = 25F5F55D6A1529D361E718CA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C4920ED5CBA4B107327CA71A /* CricketScore */,
+				932F97F215213A13506774A7 /* CricketActivity */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0FEA06DD7E63D4E301F656B8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ADF8E891A8E5DAC3AE20BE5C /* TeamLogos.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		11C5870EE07855E3ADE934A1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				02AC47AF1ECC35BBB14D1725 /* TeamLogos.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		72E844A37B9ECC0B21394851 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				894A9BF916415EF2797432F1 /* CricketActivityWidget.swift in Sources */,
+				05038E170CA8166F0D22062E /* MatchAttributes.swift in Sources */,
+				52ED141C071E4EFC7B1F6A67 /* CricketLockScreenView.swift in Sources */,
+				B64C7E282D100DCBFB2990F9 /* CricketDynamicIsland.swift in Sources */,
+				CE15AD473137AEEB965ACCA1 /* CricketExpandedDetailsView.swift in Sources */,
+				6B2E27565548CCD744F79A39 /* CricketCompactViews.swift in Sources */,
+				E187BDEF6271D161BA808CCB /* CricketActivityContentViews.swift in Sources */,
+				B42FB42C8184AC1739ECD1E9 /* CricketTeamLogo.swift in Sources */,
+				B572711D01699B551C6BCD9D /* CricketActivityMinimalView.swift in Sources */,
+				1C41FBA855376BD64810FFD8 /* CricketSmartStackView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8BDB2318C6D5723ED49D3138 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96203E89CC3D4E13D9BEA9CC /* CricketScoreApp.swift in Sources */,
+				4FFE439A17141A0340F6324B /* MatchController.swift in Sources */,
+				254865EE465DBEBB8A881CFB /* MatchSimulation.swift in Sources */,
+				FF026339D175742232659ADF /* MatchAttributes.swift in Sources */,
+				78CDD6E16B4F928218D8C6DC /* CricketTeamLogo.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2BFF942C36D24686DB2CB9D3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CricketActivity;
+			target = 932F97F215213A13506774A7 /* CricketActivity */;
+			targetProxy = 495AE71536A2BE43F12BC175 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0C64055358532CC46163767B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Cricket Score";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.cricketscore;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		4A87BBE7B83BB97418CA6B83 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CricketActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Cricket Score";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.cricketscore.activity;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		58EEF8788399AA1785537873 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		69C66CDCF7FC7A79DC5689B9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Cricket Score";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.cricketscore;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8A14B3A5FE2EA981593BA3D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9DBC6D226960D20743A19B4F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CricketActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Cricket Score";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.cricketscore.activity;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		249FD59F41F81BD8336D97D4 /* Build configuration list for PBXProject "CricketScore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				58EEF8788399AA1785537873 /* Debug */,
+				8A14B3A5FE2EA981593BA3D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BE238C7B09C796A700E065D0 /* Build configuration list for PBXNativeTarget "CricketActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A87BBE7B83BB97418CA6B83 /* Release */,
+				9DBC6D226960D20743A19B4F /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE032098A7BD84C25C9C9B3B /* Build configuration list for PBXNativeTarget "CricketScore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69C66CDCF7FC7A79DC5689B9 /* Release */,
+				0C64055358532CC46163767B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CA5060BD28E62F7EE8F4C3FA /* Project object */;
+}
